@@ -1,0 +1,13 @@
+#contenedor-list {
+   display: grid;
+   grid-template-columns: repeat(5, 1fr);
+   gap: 10px;
+   list-style: none;
+   padding: 0; 
+}
+#contenedor-list ul {
+    background-color: greenyellow;
+    padding: 10px;
+    text-align: center;
+    border-radius: 4px;
+}
